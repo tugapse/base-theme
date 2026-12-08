@@ -1,0 +1,26 @@
+/* Slate Light: Light counterpart of the base slate theme (project-hub light mode). */
+@layer base-theme.themes {
+  :root[data-theme="slate-light"] {
+    color-scheme: light;
+
+    --color-bg: #f1f5f9;
+    --color-surface-sunken: #ffffff;
+    --color-surface: #e2e8f0;
+    --color-surface-raised: #ffffff;
+    --color-surface-hover: #cbd5e1;
+    --color-input-bg: #ffffff;
+    --color-input-border: rgba(0, 0, 0, 0.08);
+    --color-text: #0f172a;
+    --color-text-strong: #020617;
+    --color-text-muted: #64748b;
+    --color-text-subtle: #94a3b8;
+    --color-border: rgba(0, 0, 0, 0.05);
+    --color-accent: #0ea5e9;
+    --color-on-accent: #ffffff;
+    --color-accent-secondary: #0ea5e9;
+    --color-success: #55a345;
+    --color-warning: #e5c300;
+    --color-danger: #e11d48;
+    --color-shadow: rgba(0, 0, 0, 0.08);
+  }
+}

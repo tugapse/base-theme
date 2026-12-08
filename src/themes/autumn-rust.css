@@ -1,0 +1,29 @@
+/* Autumn Rust: An earthy, inviting palette with rich coffee browns and terracotta orange highlights. */
+@layer base-theme.themes {
+  :root[data-theme="autumn-rust"] {
+    color-scheme: dark;
+
+    --color-bg: #1e1915;
+    --color-surface-sunken: #1e1915;
+    --color-surface: #2c241e;
+    --color-surface-raised: #382e26;
+    --color-surface-hover: #473b32;
+    --color-input-bg: #1e1915;
+    --color-input-border: #4a3e35;
+    --color-text: #dfd2c4;
+    --color-text-strong: #f5eedf;
+    --color-text-muted: #bda28b;
+    --color-text-subtle: #665849;
+    --color-border: #4a3e35;
+    --color-accent: #e07a5f;
+    --color-on-accent: #1e1915;
+    --color-accent-secondary: #f4a261;
+    --color-success: #81b29a;
+    --color-warning: #f2cc8f;
+    --color-danger: #d62828;
+    --color-backdrop: rgba(30, 25, 21, 0.85);
+    --color-shadow: rgba(0, 0, 0, 0.5);
+    --color-scrollbar-thumb: #4a3e35;
+    --color-scrollbar-thumb-hover: #e07a5f;
+  }
+}

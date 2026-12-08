@@ -1,0 +1,29 @@
+/* Twilight Coral: A warm, modern twilight aesthetic featuring deep purples and a striking coral accent. */
+@layer base-theme.themes {
+  :root[data-theme="twilight-coral"] {
+    color-scheme: dark;
+
+    --color-bg: #1a1525;
+    --color-surface-sunken: #1a1525;
+    --color-surface: #231d31;
+    --color-surface-raised: #2a243b;
+    --color-surface-hover: #352e4a;
+    --color-input-bg: #1a1525;
+    --color-input-border: #453c5c;
+    --color-text: #e0d8f0;
+    --color-text-strong: #ffffff;
+    --color-text-muted: #a89fbb;
+    --color-text-subtle: #6a5f82;
+    --color-border: #453c5c;
+    --color-accent: #ff7e67;
+    --color-on-accent: #1a1525;
+    --color-accent-secondary: #ffb4a2;
+    --color-success: #7ed6a5;
+    --color-warning: #ffd166;
+    --color-danger: #ff4a68;
+    --color-backdrop: rgba(26, 21, 37, 0.85);
+    --color-shadow: rgba(0, 0, 0, 0.5);
+    --color-scrollbar-thumb: #453c5c;
+    --color-scrollbar-thumb-hover: #ff7e67;
+  }
+}

@@ -1,0 +1,29 @@
+/* Cyber Pulse: A high-energy cyberpunk theme with deep black-purples, neon pink, and electric cyan. */
+@layer base-theme.themes {
+  :root[data-theme="cyber-pulse"] {
+    color-scheme: dark;
+
+    --color-bg: #0d0d14;
+    --color-surface-sunken: #0d0d14;
+    --color-surface: #151521;
+    --color-surface-raised: #1d1d2d;
+    --color-surface-hover: #26263b;
+    --color-input-bg: #0d0d14;
+    --color-input-border: #26263b;
+    --color-text: #d1d1e0;
+    --color-text-strong: #ffffff;
+    --color-text-muted: #7b7b99;
+    --color-text-subtle: #555570;
+    --color-border: #3d2b45;
+    --color-accent: #ff007c;
+    --color-on-accent: #ffffff;
+    --color-accent-secondary: #00f0ff;
+    --color-success: #00ff9f;
+    --color-warning: #f9f871;
+    --color-danger: #ff2a2a;
+    --color-backdrop: rgba(13, 13, 20, 0.85);
+    --color-shadow: rgba(255, 0, 124, 0.2);
+    --color-scrollbar-thumb: #26263b;
+    --color-scrollbar-thumb-hover: #ff007c;
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "dark",
+    "name": "Dark",
+    "scheme": "dark",
+    "description": "Arc-reactor cyan on deep slate blue, with phosphor green for live states. The base and default dark theme.",
+    "file": "tokens.css"
+  },
+  {
+    "id": "light",
+    "name": "Light",
+    "scheme": "light",
+    "description": "Daylight lab HUD: cool paper white, deep navy text, teal accents.",
+    "file": "themes/light.css"
+  },
+  {
+    "id": "slate",
+    "name": "Slate",
+    "scheme": "dark",
+    "description": "Deep navy slate with a cyan accent (project-hub dark mode before base-theme).",
+    "file": "themes/slate.css"
+  },
+  {
+    "id": "slate-light",
+    "name": "Slate Light",
+    "scheme": "light",
+    "description": "Light counterpart of the base slate theme (project-hub light mode).",
+    "file": "themes/slate-light.css"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight",
+    "scheme": "dark",
+    "description": "Soft periwinkle accents on a near-black canvas (omega-editor default).",
+    "file": "themes/midnight.css"
+  },
+  {
+    "id": "dark-classic",
+    "name": "Classic Dark",
+    "scheme": "dark",
+    "description": "A professional, high-contrast dark theme inspired by standard IDE environments.",
+    "file": "themes/dark-classic.css"
+  },
+  {
+    "id": "arctic-night",
+    "name": "Arctic Night",
+    "scheme": "dark",
+    "description": "A cool, easy-on-the-eyes dark theme with frosty blue accents, inspired by the Nord palette.",
+    "file": "themes/arctic-night.css"
+  },
+  {
+    "id": "arctic-light",
+    "name": "Arctic Light",
+    "scheme": "light",
+    "description": "The light side of Arctic Night: snow-white surfaces with frosty blue accents.",
+    "file": "themes/arctic-light.css"
+  },
+  {
+    "id": "twilight-coral",
+    "name": "Twilight Coral",
+    "scheme": "dark",
+    "description": "A warm, modern twilight aesthetic featuring deep purples and a striking coral accent.",
+    "file": "themes/twilight-coral.css"
+  },
+  {
+    "id": "autumn-rust",
+    "name": "Autumn Rust",
+    "scheme": "dark",
+    "description": "An earthy, inviting palette with rich coffee browns and terracotta orange highlights.",
+    "file": "themes/autumn-rust.css"
+  },
+  {
+    "id": "cyber-pulse",
+    "name": "Cyber Pulse",
+    "scheme": "dark",
+    "description": "A high-energy cyberpunk theme with deep black-purples, neon pink, and electric cyan.",
+    "file": "themes/cyber-pulse.css"
+  }
+]

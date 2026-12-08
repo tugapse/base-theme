@@ -1,0 +1,20 @@
+/*
+ * base-theme entry point: the base theme, every child theme and the base element styles.
+ * Layer order: tokens (base theme) < themes (child overrides) < base (element styles).
+ * Application styles are unlayered, so they always win over anything declared here.
+ */
+@layer base-theme.tokens, base-theme.themes, base-theme.base;
+
+@import "./tokens.css";
+@import "./base.css";
+
+@import "./themes/light.css";
+@import "./themes/slate.css";
+@import "./themes/slate-light.css";
+@import "./themes/midnight.css";
+@import "./themes/dark-classic.css";
+@import "./themes/arctic-night.css";
+@import "./themes/arctic-light.css";
+@import "./themes/twilight-coral.css";
+@import "./themes/autumn-rust.css";
+@import "./themes/cyber-pulse.css";

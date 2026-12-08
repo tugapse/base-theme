@@ -1,0 +1,11 @@
+{
+  "name": "base-theme",
+  "version": "0.1.0",
+  "description": "Shared color theme (CSS custom properties) and child themes for Fabio's projects.",
+  "license": "UNLICENSED",
+  "private": true,
+  "style": "src/index.css",
+  "files": [
+    "src"
+  ]
+}

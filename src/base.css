@@ -1,0 +1,27 @@
+/*
+ * Optional element styles driven by the tokens. Kept deliberately small: no layout, spacing or
+ * typography decisions live here yet.
+ */
+@layer base-theme.base {
+  ::selection {
+    background: var(--color-accent-soft);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-scrollbar-track);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-scrollbar-thumb);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-scrollbar-thumb-hover);
+  }
+}

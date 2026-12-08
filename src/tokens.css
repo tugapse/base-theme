@@ -1,0 +1,64 @@
+/*
+ * Base theme ("dark", the default dark theme) and the token contract.
+ *
+ * Every token below is part of the public contract. A child theme overrides any subset of them on
+ * :root[data-theme="<id>"]; whatever it leaves out is inherited from here. Tokens are named by
+ * role, never by hue: --color-accent, not --color-cyan.
+ *
+ * Derived tokens (the second block) are computed from the primary ones on :root, so a child theme
+ * that changes --color-accent also changes --color-accent-soft, --color-focus-ring, and so on,
+ * unless it sets them explicitly.
+ *
+ * Reserved prefixes for later versions: --space-*, --font-*, --radius-*, --shadow-*.
+ */
+@layer base-theme.tokens {
+  :root {
+    color-scheme: dark;
+
+    /* Backgrounds, from the deepest to the most raised */
+    --color-bg: #0f1a23; /* application canvas */
+    --color-surface-sunken: #0c161e; /* sidebars, wells */
+    --color-surface: #172531; /* panels, columns */
+    --color-surface-raised: #1e2f3d; /* cards, menus, dialogs */
+    --color-surface-hover: #24394a; /* hovered / selected rows */
+
+    /* Inputs */
+    --color-input-bg: #1e2f3d;
+    --color-input-border: rgba(79, 227, 255, 0.2);
+
+    /* Text */
+    --color-text: #d8f3ff;
+    --color-text-strong: #f2fbff; /* titles */
+    --color-text-muted: #94b1c3; /* secondary text */
+    --color-text-subtle: #5f7d8f; /* placeholders, idle icons */
+
+    /* Lines */
+    --color-border: rgba(79, 227, 255, 0.2);
+
+    /* Accent */
+    --color-accent: #4fe3ff;
+    --color-on-accent: #0f1a23; /* text and icons on top of --color-accent */
+    --color-accent-secondary: #7aa7ff;
+
+    /* Status */
+    --color-success: #3dff9a;
+    --color-warning: #ffb547;
+    --color-danger: #ff4d5e;
+
+    /* Overlays */
+    --color-backdrop: rgba(0, 0, 0, 0.6);
+    --color-shadow: rgba(0, 0, 0, 0.45);
+  }
+
+  :root {
+    /* Derived tokens */
+    --color-accent-hover: color-mix(in srgb, var(--color-accent) 85%, white);
+    --color-accent-soft: color-mix(in srgb, var(--color-accent) 15%, transparent);
+    --color-focus-ring: color-mix(in srgb, var(--color-accent) 40%, transparent);
+    --color-on-danger: #ffffff;
+
+    --color-scrollbar-track: transparent;
+    --color-scrollbar-thumb: var(--color-surface-hover);
+    --color-scrollbar-thumb-hover: var(--color-text-subtle);
+  }
+}

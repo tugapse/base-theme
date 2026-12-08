@@ -1,0 +1,26 @@
+/* Light: Daylight lab HUD: cool paper white, deep navy text, teal accents. */
+@layer base-theme.themes {
+  :root[data-theme="light"] {
+    color-scheme: light;
+
+    --color-bg: #e9f0f4;
+    --color-surface-sunken: #f3f7f9;
+    --color-surface: #ffffff;
+    --color-surface-raised: #ffffff;
+    --color-surface-hover: #dde7ed;
+    --color-input-bg: #ffffff;
+    --color-input-border: rgba(10, 60, 80, 0.16);
+    --color-text: #13222e;
+    --color-text-strong: #0a1620;
+    --color-text-muted: #5b6f7c;
+    --color-text-subtle: #8a9ba6;
+    --color-border: rgba(10, 60, 80, 0.16);
+    --color-accent: #00838f;
+    --color-on-accent: #ffffff;
+    --color-accent-secondary: #1e5bd8;
+    --color-success: #0b8f5a;
+    --color-warning: #b45309;
+    --color-danger: #d12c3a;
+    --color-shadow: rgba(10, 40, 60, 0.08);
+  }
+}
